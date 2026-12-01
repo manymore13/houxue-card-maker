@@ -1,0 +1,454 @@
+:root {
+  --token-brand: #e0662a;
+  --token-ink: #f2e7da;
+  --token-paper: #17110d;
+  --token-accent: #f2b544;
+  --token-border-radius: 0px;
+  --muted: rgba(242, 231, 218, 0.62);
+  --line: rgba(242, 231, 218, 0.14);
+  --line-strong: rgba(242, 231, 218, 0.34);
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+  --sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+.page {
+  background: var(--token-paper);
+  color: var(--token-ink);
+  font-family: var(--sans);
+  padding-bottom: 40px;
+}
+
+/* ---------- 首屏：炉膛 + 温度带 ---------- */
+.hero {
+  position: relative;
+  padding-bottom: 0;
+  overflow: hidden;
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  height: 300px;
+}
+
+.hero-fade {
+  position: absolute;
+  top: 264px;
+  right: 0;
+  left: 0;
+  height: 36px;
+  background: linear-gradient(180deg, rgba(23, 17, 13, 0) 0%, #17110d 100%);
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  padding: 24px 20px 0 20px;
+}
+
+.kicker {
+  display: block;
+  margin-bottom: 26px;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 2.4px;
+  color: var(--token-accent);
+}
+
+.title {
+  display: block;
+  font-size: 44px;
+  line-height: 58px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.lead {
+  display: block;
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 27px;
+  color: var(--muted);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  margin-top: 28px;
+}
+
+/* ---------- 按钮：直角、实心或细边 ---------- */
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 24px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 0;
+  background: var(--token-brand);
+  color: #1a0f08;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.btn-ghost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--token-ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ---------- 温度带：母题长出来的形状 ---------- */
+.band {
+  position: relative;
+  margin-top: 34px;
+}
+
+.scale {
+  display: grid;
+  height: 12px;
+  padding: 0 20px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.scale-tick {
+  width: 1px;
+  height: 10px;
+  background: rgba(242, 231, 218, 0.32);
+}
+
+.band-bar {
+  height: 84px;
+  background: linear-gradient(96deg, #f7d98a 0%, #e0662a 26%, #8f2f14 56%, #2a1108 80%, #17110d 100%);
+}
+
+.band-fade-top {
+  position: absolute;
+  top: 12px;
+  right: 0;
+  left: 0;
+  height: 26px;
+  background: linear-gradient(180deg, #17110d 0%, rgba(23, 17, 13, 0) 100%);
+}
+
+.band-fade-bot {
+  position: absolute;
+  right: 0;
+  bottom: 30px;
+  left: 0;
+  height: 24px;
+  background: linear-gradient(180deg, rgba(23, 17, 13, 0) 0%, #17110d 100%);
+}
+
+.band-marks {
+  display: grid;
+  padding: 10px 20px 0 20px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.mark {
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+/* ---------- 三格事实 ---------- */
+.facts {
+  display: flex;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.fact {
+  flex: 1;
+  padding: 18px 20px;
+}
+
+.fact-mid {
+  border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+}
+
+.fact-k {
+  display: block;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.fact-v {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--muted);
+}
+
+/* ---------- 区块 ---------- */
+.sec {
+  padding: 56px 20px 0 20px;
+}
+
+.sec-head {
+  display: flex;
+  align-items: center;
+}
+
+.sec-rule {
+  width: 28px;
+  height: 2px;
+  margin-right: 12px;
+  background: var(--token-brand);
+}
+
+.sec-title {
+  font-size: 28px;
+  line-height: 38px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- 价目 ---------- */
+.menu {
+  margin-top: 6px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 18px 0;
+}
+
+.item-line {
+  border-top: 1px solid var(--line);
+}
+
+.item-main {
+  flex: 1;
+  padding-right: 16px;
+}
+
+.item-name {
+  display: block;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.item-note {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--muted);
+}
+
+.item-price {
+  display: block;
+  font-family: var(--mono);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--token-accent);
+}
+
+.menu-note {
+  display: block;
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--muted);
+}
+
+/* ---------- 到店 ---------- */
+.visit {
+  padding: 56px 20px 0 20px;
+}
+
+.visit-addr-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 14px;
+}
+
+.visit-addr {
+  display: block;
+  flex: 1;
+  font-size: 15px;
+  line-height: 26px;
+}
+
+.visit-arrow {
+  display: block;
+  margin-left: 10px;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--token-brand);
+}
+
+.visit-hit {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 44px;
+  opacity: 0;
+  border: none;
+  background: transparent;
+}
+
+.visit-time {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--muted);
+}
+
+.visit-actions {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.visit-actions .btn-ghost {
+  flex: 1;
+  height: 44px;
+  margin-right: 10px;
+}
+
+/* ---------- FAQ（宿主注入的 DOM，类名不能改） ---------- */
+.faq-sec {
+  padding: 56px 20px 0 20px;
+}
+
+.faq {
+  margin-top: 14px;
+  padding: 2px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+
+.faq-item {
+  position: relative;
+  border-top: 1px solid var(--line);
+}
+
+.faq-item-first {
+  border-top-width: 0;
+}
+
+.faq-chevron {
+  display: flex;
+  width: 24px;
+  height: 64px;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  transform: rotate(0deg);
+  transition: transform 360ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.faq-chevron-icon {
+  display: block;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  font-size: 1px;
+  line-height: 0;
+  color: transparent;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 7px solid var(--muted);
+}
+
+.faq-q {
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 64px;
+  margin: -64px 0 0 0;
+  padding: 18px 36px 18px 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 500;
+  color: var(--token-ink);
+}
+
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 360ms cubic-bezier(0.22, 0.61, 0.36, 1), opacity 220ms ease-out;
+}
+
+.faq-a.is-open {
+  max-height: 360px;
+  opacity: 1;
+}
+
+.faq-a-inner {
+  padding-bottom: 18px;
+}
+
+.faq-answer {
+  display: block;
+  font-size: 15px;
+  line-height: 25px;
+  color: var(--muted);
+}
+
+.faq-hit-a {
+  display: block;
+  width: 100%;
+  height: 72px;
+  margin-top: -72px;
+  border: none;
+  background: transparent;
+  opacity: 0;
+}
+
+/* ---------- 页脚 ---------- */
+.footer {
+  margin-top: 56px;
+  padding: 20px 20px 0 20px;
+  border-top: 1px solid var(--line);
+}
+
+.footer-name {
+  display: block;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.footer-note {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--muted);
+}
